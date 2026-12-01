@@ -47,7 +47,7 @@
     "oxlint": "^1.93.0",
     "oxlint-tsgolint": "^7.0.2006",
     "tsify": "^5.0.4",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   },
   "engines": {
     "node": ">=12.0"
