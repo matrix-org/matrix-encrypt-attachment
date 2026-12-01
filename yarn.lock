@@ -689,6 +689,31 @@
     portfinder "^1.0.32"
     ws "^7.5.10"
 
+"@web/dev-server-core@^1.0.5":
+  version "1.0.5"
+  resolved "https://registry.yarnpkg.com/@web/dev-server-core/-/dev-server-core-1.0.5.tgz#75481580152eda4594b464f6187f62f152fed705"
+  integrity sha512-ljUKKuwDLqUE/f9s25Cg7L9RZNxIP2kkZHzC8eVtFwf+jww5aNdnzVVT4kcMAl1KWjMuUt7KOUlLP8vWjs1Nng==
+  dependencies:
+    "@types/koa" "^2.11.6"
+    "@types/ws" "^7.4.0"
+    "@web/parse5-utils" "^3.0.1"
+    chokidar "^4.0.1"
+    clone "^2.1.2"
+    es-module-lexer "^1.0.0"
+    get-stream "^6.0.0"
+    is-stream "^2.0.0"
+    isbinaryfile "^5.0.0"
+    koa "^2.16.1"
+    koa-etag "^4.0.0"
+    koa-send "^5.0.1"
+    koa-static "^5.0.0"
+    lru-cache "^8.0.4"
+    mime-types "^2.1.27"
+    parse5 "^6.0.1"
+    picomatch "^2.3.2"
+    portfinder "^1.0.32"
+    ws "^7.5.10"
+
 "@web/dev-server-rollup@^1.0.1":
   version "1.0.1"
   resolved "https://registry.yarnpkg.com/@web/dev-server-rollup/-/dev-server-rollup-1.0.1.tgz#1165b33d4c1ccd425973d59e42568af352d8addb"
@@ -747,10 +772,10 @@
     "@web/test-runner-core" "^1.0.1"
     mkdirp "^1.0.4"
 
-"@web/test-runner-core@^1.0.1":
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/@web/test-runner-core/-/test-runner-core-1.0.1.tgz#a5a5759a61fca2cffd324ef956b98e2c092d0bb0"
-  integrity sha512-CkhMH6ieWwrFjv598jsrfGdnUbDsYjoJqgoSk9VhhOuU1F0/se3wwUdlxZQzsALY6gHT7zpREPiP2wxxjU8rqg==
+"@web/test-runner-core@^1.0.1", "@web/test-runner-core@^1.0.2":
+  version "1.0.3"
+  resolved "https://registry.yarnpkg.com/@web/test-runner-core/-/test-runner-core-1.0.3.tgz#4cbb58ebeccb0f678f08eed0d06aab09a2fa5372"
+  integrity sha512-3SEAcJ7TBY6FlGzkuA6bUHwmCRUqpphxy5c7D+yvaZG4G80G8HQV9UbKDdAFBSKyQROpRTSTs4E050ozyhg8kw==
   dependencies:
     "@babel/code-frame" "^7.12.11"
     "@types/babel__code-frame" "^7.0.2"
@@ -760,7 +785,7 @@
     "@types/istanbul-lib-coverage" "^2.0.3"
     "@types/istanbul-reports" "^3.0.0"
     "@web/browser-logs" "^1.0.1"
-    "@web/dev-server-core" "^1.0.3"
+    "@web/dev-server-core" "^1.0.5"
     chokidar "^4.0.1"
     cli-cursor "^3.1.0"
     co-body "^6.1.0"
@@ -775,7 +800,6 @@
     log-update "^4.0.0"
     nanocolors "^0.2.1"
     nanoid "^3.1.25"
-    open "^8.0.2"
     picomatch "^2.3.2"
     source-map "^0.7.3"
 
@@ -798,11 +822,11 @@
     "@web/test-runner-core" "^1.0.1"
 
 "@web/test-runner-playwright@^1.0.1":
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/@web/test-runner-playwright/-/test-runner-playwright-1.0.1.tgz#89fc17de4ddd90baa12e26cfe08a64cc92a67fac"
-  integrity sha512-7I051HvqMpS1ua2UeQX2BSx8d5uK4WssrrTuDH1NQPNho9BYTUj8n0+qmccmwBhy03afhak/7A/Riurhgo39xg==
+  version "1.0.2"
+  resolved "https://registry.yarnpkg.com/@web/test-runner-playwright/-/test-runner-playwright-1.0.2.tgz#a644f3e1ef5d52400e78e378bb5bee341c97f0e8"
+  integrity sha512-3BFkze3/G910cp88JTYavydPsx3eHI7oYj7J6CXKtiCvC4vKmCzKv2hSY5FyrP2wVaJ46LeD+/PXZB7t4CAr+w==
   dependencies:
-    "@web/test-runner-core" "^1.0.1"
+    "@web/test-runner-core" "^1.0.2"
     "@web/test-runner-coverage-v8" "^1.0.1"
     playwright "^1.53.0"
 
